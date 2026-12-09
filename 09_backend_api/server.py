@@ -84,7 +84,7 @@ def on_startup():
     ckpt = os.path.join(ROOT_DIR, "saved_models", "ensemble_fusion", "tri_fusion_ensemble.pth")
     if os.path.exists(ckpt):
         fusion_model = TriModelEmbeddingFusion(num_classes=len(DISEASE_CLASSES), pretrained=False).to(device)
-        fusion_model.load_state_dict(torch.load(ckpt, map_location=device))
+        fusion_model.load_state_dict(torch.load(ckpt, map_location=device, weights_only=False))
         fusion_model.eval()
 
 

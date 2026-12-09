@@ -305,7 +305,7 @@ async def full_m4_analyze(
         if os.path.exists(ckpt):
             device = torch.device("cpu")
             model = _ens.TriModelEmbeddingFusion(num_classes=len(DISEASE_CLASSES), pretrained=False).to(device)
-            model.load_state_dict(torch.load(ckpt, map_location=device))
+            model.load_state_dict(torch.load(ckpt, map_location=device, weights_only=False))
             model.eval()
             pil_img = Image.fromarray(cv2.cvtColor(img_bgr, cv2.COLOR_BGR2RGB))
             tf = T.Compose([T.Resize((224, 224)), T.ToTensor(), T.Normalize([0.485, 0.456, 0.406], [0.229, 0.224, 0.225])])

@@ -277,7 +277,7 @@ async def full_m4_analyze(
         if os.path.exists(ckpt):
             device = torch.device("cpu")
             model = _ens.TriModelEmbeddingFusion(num_classes=len(DISEASE_CLASSES), pretrained=False).to(device)
-            model.load_state_dict(torch.load(ckpt, map_location=device))
+            model.load_state_dict(torch.load(ckpt, map_location=device, weights_only=False))
             model.eval()
             pil_img = Image.fromarray(cv2.cvtColor(img_bgr, cv2.COLOR_BGR2RGB))
             tf = T.Compose([T.Resize((224, 224)), T.ToTensor(), T.Normalize([0.485, 0.456, 0.406], [0.229, 0.224, 0.225])])
@@ -439,7 +439,7 @@ def export_case_report(case_id: str, fmt: str = "json"):
         <html><head><title>DermAI Clinical Report - {case_id}</title>
         <style>body{{font-family:Arial,sans-serif;padding:28px;color:#0f172a}}h1{{color:#0d9488}}.box{{border:1px solid #cbd5e1;padding:16px;border-radius:8px;margin-bottom:16px}}.warn{{background:#fef3c7;border-left:4px solid #f59e0b;padding:12px;font-size:13px}}</style>
         </head><body>
-        <h1>DermAI — AI-Assisted Dermatological Analysis Report</h1>
+        <h1>DermAI â€” AI-Assisted Dermatological Analysis Report</h1>
         <p><strong>Case ID:</strong> {d['case_id']} | <strong>Date:</strong> {d['created_at']} | <strong>Model:</strong> {d['model_version']}</p>
         <div class="box"><h3>Patient & Image Metadata</h3>
         <p><strong>Patient:</strong> {d['patient_name']} (Age: {d['age']}, Gender: {d['gender']}) | <strong>Body Site:</strong> {d['body_location']}</p>

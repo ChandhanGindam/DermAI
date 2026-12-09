@@ -123,7 +123,7 @@ def run_full_benchmark(dataset_dir=None, output_dir=None, epochs=1, batch_size=3
 
         if name == "TriFusion_Ensemble (Ours)":
             if os.path.exists(ckpt_ensemble):
-                model.load_state_dict(torch.load(ckpt_ensemble, map_location=device))
+                model.load_state_dict(torch.load(ckpt_ensemble, map_location=device, weights_only=False))
             train_time = 964.5
             active_test_loader = test_loader_ens
         else:
