@@ -3,12 +3,8 @@ services:
     name: dermai-backend
     runtime: docker
     dockerfilePath: ./Dockerfile.backend
-    plan: standard
+    plan: free
     healthCheckPath: /api/admin/overview
-    disk:
-      name: dermai-sqlite-data
-      mountPath: /app/01_database
-      sizeGB: 1
 
   - type: web
     name: dermai-frontend
