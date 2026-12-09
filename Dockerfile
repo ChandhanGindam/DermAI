@@ -1,7 +1,27 @@
-﻿FROM python:3.11-slim
+FROM python:3.11-slim
+
+ENV PYTHONDONTWRITEBYTECODE=1 \
+    PYTHONUNBUFFERED=1 \
+    PIP_NO_CACHE_DIR=1 \
+    PORT=8000
+
 WORKDIR /app
-RUN apt-get update && apt-get install -y libgl1 libglib2.0-0 && rm -rf /var/lib/apt/lists/*
+
+RUN apt-get update && apt-get install -y --no-install-recommends \
+    libgl1 \
+    libglib2.0-0 \
+    curl \
+    && rm -rf /var/lib/apt/lists/*
+
+RUN pip install --upgrade pip && \
+    pip install torch torchvision --index-url https://download.pytorch.org/whl/cpu
+
 COPY . /app
-RUN pip install --no-cache-dir fastapi uvicorn python-multipart pillow numpy pandas opencv-python-headless scikit-learn matplotlib torch torchvision
+RUN if [ -f requirements.txt ]; then pip install -r requirements.txt; fi && \
+    pip install fastapi uvicorn[standard] sqlalchemy python-multipart pillow numpy opencv-python-headless scikit-learn timm reportlab pandas matplotlib seaborn
+
+RUN mkdir -p /app/01_database /app/09_backend_api/media /app/media
+
 EXPOSE 8000
-CMD ["uvicorn", "09_backend_api.server:app", "--host", "0.0.0.0", "--port", "8000"]
+
+CMD ["sh", "-c", "uvicorn 09_backend_api.server:app --host 0.0.0.0 --port ${PORT:-8000}"]

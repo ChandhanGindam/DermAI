@@ -1,4 +1,12 @@
-﻿# DermAI: Skin Disease Detector from Mobile Images Using Deep Learning
+---
+title: DermAI
+emoji: 🩺
+colorFrom: blue
+colorTo: indigo
+sdk: docker
+app_port: 8000
+---
+# DermAI: Skin Disease Detector from Mobile Images Using Deep Learning
 Full-stack Clinical Decision Support System implementing all 19 specification modules across 5 user roles (Patient, Dermatologist / Clinician, Medical Researcher, Data Scientist / ML Engineer, Administrator) powered by TriFusion_Ensemble (MobileNetV2 + ResNet-50 + Swin-Transformer, 91.67% Accuracy, 91.25% Macro F1).
 
 ## Quick Start
