@@ -1,0 +1,22 @@
+{
+  "report_title": "DermAI Skin Lesion Analysis Report",
+  "generated_at_utc": "2026-12-03 12:54:10 UTC",
+  "report_contents": {
+    "case_id": 9,
+    "patient_uid": 3,
+    "analysis_date": "2026-12-03 12:54:10 UTC",
+    "image_information": "1584x1584 -> 224x224 RGB",
+    "image_quality_result": "Good Quality",
+    "detected_lesion_zone": "Lower-Midline Skin Region (x:0, y:68, 224x156px)",
+    "anatomical_site": "Right Forearm",
+    "predicted_condition": "Basal Cell Carcinoma (BCC)",
+    "confidence_score": "99.99%",
+    "top_n_predictions": "Basal Cell Carcinoma (99.99%), Melanoma (0.01%), Actinic Keratosis (0.0%)",
+    "risk_category": "Moderate-High Risk",
+    "explainability_visualization": "/media/cases/20261203_125409_436360/06_gradcam_explainability.png",
+    "model_version": "DermAI Tri-Fusion v3.0 (MobileNetV2 + ResNet-50 + Swin)",
+    "analysis_summary": "Consult Dermatologist Within 1-2 Weeks",
+    "disclaimer": "NOTICE: This output is AI-assisted analysis and is NOT a standalone medical diagnosis."
+  },
+  "regulatory_notice": "NOTICE: This output is AI-assisted analysis and is NOT a standalone medical diagnosis."
+}

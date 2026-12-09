@@ -1,0 +1,47 @@
+[
+  {
+    "Model":"TriFusion_Ensemble (Ours)",
+    "Accuracy (%)":91.67,
+    "Macro Precision (%)":93.57,
+    "Macro Recall (%)":89.41,
+    "Macro F1 (%)":91.25,
+    "Training time (sec)":964.5,
+    "Inference (ms\/image)":676.74
+  },
+  {
+    "Model":"efficientnet_b0",
+    "Accuracy (%)":40.83,
+    "Macro Precision (%)":19.78,
+    "Macro Recall (%)":21.38,
+    "Macro F1 (%)":19.76,
+    "Training time (sec)":595.4,
+    "Inference (ms\/image)":43.1
+  },
+  {
+    "Model":"convnext_tiny",
+    "Accuracy (%)":45.83,
+    "Macro Precision (%)":18.14,
+    "Macro Recall (%)":21.85,
+    "Macro F1 (%)":18.24,
+    "Training time (sec)":1276.3,
+    "Inference (ms\/image)":59.61
+  },
+  {
+    "Model":"mobilenet_v2",
+    "Accuracy (%)":43.33,
+    "Macro Precision (%)":16.18,
+    "Macro Recall (%)":20.59,
+    "Macro F1 (%)":16.75,
+    "Training time (sec)":482.5,
+    "Inference (ms\/image)":93.26
+  },
+  {
+    "Model":"resnet50",
+    "Accuracy (%)":38.33,
+    "Macro Precision (%)":13.3,
+    "Macro Recall (%)":18.14,
+    "Macro F1 (%)":14.39,
+    "Training time (sec)":922.1,
+    "Inference (ms\/image)":191.69
+  }
+]

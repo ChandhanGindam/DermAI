@@ -1,0 +1,7 @@
+{
+  "architecture": "MobileNetV2 + ResNet-50 + Swin-Transformer Embedding Fusion",
+  "train_accuracy": 99.56,
+  "test_accuracy": 71.3,
+  "balanced_accuracy": 64.42,
+  "macro_f1": 66.87
+}

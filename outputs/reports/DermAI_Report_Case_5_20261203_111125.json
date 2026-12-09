@@ -1,0 +1,22 @@
+{
+  "report_title": "DermAI Skin Lesion Analysis Report",
+  "generated_at_utc": "2026-12-03 11:11:25 UTC",
+  "report_contents": {
+    "case_id": 5,
+    "patient_uid": 4,
+    "analysis_date": "2026-12-03 11:11:25 UTC",
+    "image_information": "422x422 -> 224x224 RGB",
+    "image_quality_result": "Poor Quality",
+    "detected_lesion_zone": "Central-Midline Skin Region (x:76, y:78, 56x71px)",
+    "anatomical_site": "Right Forearm",
+    "predicted_condition": "Melanoma (MEL)",
+    "confidence_score": "100.0%",
+    "top_n_predictions": "Melanoma (100.0%), Seborrheic Keratosis (0.0%), Squamous Cell Carcinoma (0.0%)",
+    "risk_category": "Requires Clinical Review",
+    "explainability_visualization": "/media/cases/20261203_111123_610765/06_gradcam_explainability.png",
+    "model_version": "DermAI Tri-Fusion v3.0 (MobileNetV2 + ResNet-50 + Swin)",
+    "analysis_summary": "Low AI Confidence / Image Quality - Consult Dermatologist",
+    "disclaimer": "NOTICE: This output is AI-assisted analysis and is NOT a standalone medical diagnosis."
+  },
+  "regulatory_notice": "NOTICE: This output is AI-assisted analysis and is NOT a standalone medical diagnosis."
+}

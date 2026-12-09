@@ -1,0 +1,13 @@
+venv/
+.venv/
+__pycache__/
+*.pyc
+.git/
+*.zip
+*.tar
+*.tar.gz
+00_dataset*/
+data/
+dataset/
+10_frontend_dashboard/node_modules/
+10_frontend_dashboard/dist/

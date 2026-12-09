@@ -1,0 +1,22 @@
+{
+  "report_title": "DermAI Skin Lesion Analysis Report",
+  "generated_at_utc": "2026-12-03 09:50:47 UTC",
+  "report_contents": {
+    "case_id": 3,
+    "patient_uid": 3,
+    "analysis_date": "2026-12-03 09:50:47 UTC",
+    "image_information": "1133x1133 -> 224x224 RGB",
+    "image_quality_result": "Good Quality",
+    "detected_lesion_zone": "Central-Left Skin Region (x:0, y:0, 157x209px)",
+    "anatomical_site": "Chest / Neck",
+    "predicted_condition": "Actinic Keratosis (ACK)",
+    "confidence_score": "99.41%",
+    "top_n_predictions": "Actinic Keratosis (99.41%), Seborrheic Keratosis (0.56%), Basal Cell Carcinoma (0.03%)",
+    "risk_category": "Moderate Risk",
+    "explainability_visualization": "/media/cases/20261203_095038_387018/06_gradcam_explainability.png",
+    "model_version": "DermAI Tri-Fusion v3.0 (MobileNetV2 + ResNet-50 + Swin)",
+    "analysis_summary": "Moderate - Schedule Preventive Dermatology Check",
+    "disclaimer": "NOTICE: This output is AI-assisted analysis and is NOT a standalone medical diagnosis."
+  },
+  "regulatory_notice": "NOTICE: This output is AI-assisted analysis and is NOT a standalone medical diagnosis."
+}

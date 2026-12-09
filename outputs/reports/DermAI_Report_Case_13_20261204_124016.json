@@ -1,0 +1,22 @@
+{
+  "report_title": "DermAI Skin Lesion Analysis Report",
+  "generated_at_utc": "2026-12-04 12:40:16 UTC",
+  "report_contents": {
+    "case_id": 13,
+    "patient_uid": 1,
+    "analysis_date": "2026-12-04 12:40:16 UTC",
+    "image_information": "521x522 -> 224x224 RGB",
+    "image_quality_result": "Poor Quality",
+    "detected_lesion_zone": "Central-Midline Skin Region (x:28, y:0, 196x224px)",
+    "anatomical_site": "Upper Back",
+    "predicted_condition": "Seborrheic Keratosis (SEK)",
+    "confidence_score": "62.99%",
+    "top_n_predictions": "Seborrheic Keratosis (62.99%), Actinic Keratosis (34.34%), Melanoma (2.01%)",
+    "risk_category": "Requires Clinical Review",
+    "explainability_visualization": "/media/cases/20261204_124015_002232/06_gradcam_explainability.png",
+    "model_version": "DermAI Tri-Fusion v3.0 (MobileNetV2 + ResNet-50 + Swin)",
+    "analysis_summary": "Low AI Confidence / Image Quality - Consult Dermatologist",
+    "disclaimer": "NOTICE: This output is AI-assisted analysis and is NOT a standalone medical diagnosis."
+  },
+  "regulatory_notice": "NOTICE: This output is AI-assisted analysis and is NOT a standalone medical diagnosis."
+}

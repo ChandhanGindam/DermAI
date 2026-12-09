@@ -1,0 +1,22 @@
+{
+  "report_title": "DermAI Skin Lesion Analysis Report",
+  "generated_at_utc": "2026-12-07 12:48:26 UTC",
+  "report_contents": {
+    "case_id": 15,
+    "patient_uid": 1,
+    "analysis_date": "2026-12-07 12:48:26 UTC",
+    "image_information": "392x392 -> 224x224 RGB",
+    "image_quality_result": "Acceptable Quality",
+    "detected_lesion_zone": "Central-Left Skin Region (x:0, y:0, 102x224px)",
+    "anatomical_site": "Face / Cheek",
+    "predicted_condition": "Actinic Keratosis (ACK)",
+    "confidence_score": "86.72%",
+    "top_n_predictions": "Actinic Keratosis (86.72%), Seborrheic Keratosis (9.55%), Melanocytic Nevus (3.73%)",
+    "risk_category": "Moderate Risk",
+    "explainability_visualization": "/media/cases/20261207_124825_160223/06_gradcam_explainability.png",
+    "model_version": "DermAI Tri-Fusion v3.0 (MobileNetV2 + ResNet-50 + Swin)",
+    "analysis_summary": "Moderate - Schedule Preventive Dermatology Check",
+    "disclaimer": "NOTICE: This output is AI-assisted analysis and is NOT a standalone medical diagnosis."
+  },
+  "regulatory_notice": "NOTICE: This output is AI-assisted analysis and is NOT a standalone medical diagnosis."
+}

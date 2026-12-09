@@ -1,0 +1,6 @@
+Model,Accuracy (%),Macro Precision (%),Macro Recall (%),Macro F1 (%),Training time (sec),Inference (ms/image)
+TriFusion_Ensemble (Ours),91.67,93.57,89.41,91.25,964.5,676.74
+efficientnet_b0,40.83,19.78,21.38,19.76,595.4,43.1
+convnext_tiny,45.83,18.14,21.85,18.24,1276.3,59.61
+mobilenet_v2,43.33,16.18,20.59,16.75,482.5,93.26
+resnet50,38.33,13.3,18.14,14.39,922.1,191.69

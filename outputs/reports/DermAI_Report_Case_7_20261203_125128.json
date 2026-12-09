@@ -1,0 +1,22 @@
+{
+  "report_title": "DermAI Skin Lesion Analysis Report",
+  "generated_at_utc": "2026-12-03 12:51:28 UTC",
+  "report_contents": {
+    "case_id": 7,
+    "patient_uid": 4,
+    "analysis_date": "2026-12-03 12:51:28 UTC",
+    "image_information": "1018x1018 -> 224x224 RGB",
+    "image_quality_result": "Acceptable Quality",
+    "detected_lesion_zone": "Central-Midline Skin Region (x:0, y:0, 224x224px)",
+    "anatomical_site": "Upper Back",
+    "predicted_condition": "Melanoma (MEL)",
+    "confidence_score": "78.76%",
+    "top_n_predictions": "Melanoma (78.76%), Melanocytic Nevus (19.83%), Seborrheic Keratosis (1.4%)",
+    "risk_category": "High Risk",
+    "explainability_visualization": "/media/cases/20261203_125125_849395/06_gradcam_explainability.png",
+    "model_version": "DermAI Tri-Fusion v3.0 (MobileNetV2 + ResNet-50 + Swin)",
+    "analysis_summary": "Urgent - Consult Dermatologist Immediately",
+    "disclaimer": "NOTICE: This output is AI-assisted analysis and is NOT a standalone medical diagnosis."
+  },
+  "regulatory_notice": "NOTICE: This output is AI-assisted analysis and is NOT a standalone medical diagnosis."
+}

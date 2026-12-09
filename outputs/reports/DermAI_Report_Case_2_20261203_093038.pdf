@@ -1,0 +1,38 @@
+%PDF-1.4
+1 0 obj << /Type /Catalog /Pages 2 0 R >> endobj
+2 0 obj << /Type /Pages /Kids [3 0 R] /Count 1 >> endobj
+3 0 obj << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 5 0 R >> >> >> endobj
+4 0 obj << /Length 1269 >> stream
+BT
+/F1 11 Tf
+/F1 15 Tf
+1 0 0 1 48 750 Tm (DermAI - AI-Assisted Skin Lesion Analysis Report) Tj
+/F1 11 Tf
+1 0 0 1 48 730 Tm (Case ID: #2   |   Analysis Date: 2026-12-03 09:30:38 UTC) Tj
+1 0 0 1 48 710 Tm (Model Version: DermAI Tri-Fusion v3.0 \(MobileNetV2 + ResNet-50 + Swin\)) Tj
+1 0 0 1 48 690 Tm (Image Information: 674x674 -> 224x224 RGB) Tj
+1 0 0 1 48 670 Tm (Image Quality Result: Acceptable Quality) Tj
+1 0 0 1 48 650 Tm (Anatomical Site & Detected Lesion: Face / Cheek \(Upper-Midline Skin Region \(x:0, y:0, 224x104px) Tj
+1 0 0 1 48 630 Tm (Predicted Condition: Actinic Keratosis \(ACK\)) Tj
+1 0 0 1 48 610 Tm (Confidence Score: 35.68%) Tj
+1 0 0 1 48 590 Tm (Top-N Differential: Actinic Keratosis \(35.68%\), Seborrheic Keratosis \(24.04%\), Basal Cell Carci) Tj
+1 0 0 1 48 570 Tm (Risk Category: Requires Clinical Review) Tj
+1 0 0 1 48 550 Tm (Explainability Visualization: /media/cases/20261203_093032_914688/06_gradcam_explainability.png) Tj
+1 0 0 1 48 530 Tm (Analysis Summary: Low AI Confidence / Image Quality - Consult Dermatologist) Tj
+1 0 0 1 48 510 Tm (--------------------------------------------------------------------------------) Tj
+1 0 0 1 48 490 Tm (NOTICE: This output is AI-assisted analysis and is NOT a standalone medical diagnosis.) Tj
+ET
+endstream endobj
+5 0 obj << /Type /Font /Subtype /Type1 /BaseFont /Helvetica >> endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000241 00000 n 
+0000001562 00000 n 
+trailer << /Size 6 /Root 1 0 R >>
+startxref
+1632
+%%EOF

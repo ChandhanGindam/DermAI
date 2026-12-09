@@ -1,0 +1,23 @@
+services:
+  backend:
+    image: dermai_fullstack-backend:latest
+    container_name: dermai-backend
+    ports:
+      - "8000:8000"
+    volumes:
+      - dermai_db:/app/01_database
+      - dermai_media:/app/09_backend_api/media
+    restart: unless-stopped
+
+  frontend:
+    image: dermai_fullstack-frontend:latest
+    container_name: dermai-frontend
+    ports:
+      - "5173:80"
+    depends_on:
+      - backend
+    restart: unless-stopped
+
+volumes:
+  dermai_db:
+  dermai_media:
