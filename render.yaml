@@ -1,24 +1,16 @@
 services:
   - type: web
-    name: dermai-backend
-    runtime: docker
-    dockerfilePath: ./Dockerfile.backend
-    plan: free
-    healthCheckPath: /api/admin/overview
-
-  - type: web
     name: dermai-frontend
     runtime: static
-    rootDir: 10_frontend_dashboard
-    buildCommand: npm install && npm run build
-    staticPublishPath: dist
+    buildCommand: cd 08_frontend_react && npm install && npm run build
+    staticPublishPath: 08_frontend_react/dist
     routes:
       - type: rewrite
         source: /api/*
-        destination: https://dermai-backend.onrender.com/api/*
+        destination: https://dermai-backend-production-d35882c2.up.railway.app/api/*
       - type: rewrite
         source: /media/*
-        destination: https://dermai-backend.onrender.com/media/*
+        destination: https://dermai-backend-production-d35882c2.up.railway.app/media/*
       - type: rewrite
         source: /*
         destination: /index.html
